@@ -115,7 +115,7 @@
       </div>
 
       <div class="more-wrap">
-        <button class="btn more-btn" id="viewMore" type="button" aria-controls="moreGrid" aria-expanded="false">View more templates</button>
+        <a class="btn more-btn" href="/templates">View more templates</a>
       </div>
     </section>
 
@@ -140,15 +140,6 @@
   <script>
     var popup = document.getElementById("fscssPopup");
     document.getElementById("closePopup").onclick = function () { popup.className = "popup hidden"; };
-
-    var more = document.getElementById("moreGrid");
-    var btn = document.getElementById("viewMore");
-    btn.onclick = function () {
-      var open = more.hasAttribute("hidden");
-      if (open) { more.removeAttribute("hidden"); } else { more.setAttribute("hidden", ""); }
-      btn.setAttribute("aria-expanded", open ? "true" : "false");
-      btn.textContent = open ? "Show less" : "View more templates";
-    };
   </script>
 </body>
 </html>
