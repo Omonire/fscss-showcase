@@ -1,0 +1,15 @@
+/* Engineered by Omonire (github.com/omonire) */
+$bg:#f8fffb; $surface:#fff; $ink:#052e16; $muted:#4b5563; $line:#dcfce7; $accent:#16a34a; $accent2:#15803d;
+*{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;background:linear-gradient(180deg,#fff,$bg);color:$ink!}
+.wrap{width:min(1100px,calc(100% - 40px));margin-inline:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0} .links{display:flex;gap:18px;color:$muted!} a{color:inherit;text-decoration:none}
+.brand{font-weight:800;font-size:1.35rem} .brand span{color:$accent!}
+.btn{display:inline-flex;padding:12px 18px;border-radius:12px;background:$accent!;color:#fff;font-weight:700;border:1px solid $accent!} .btn.ghost{background:#fff;color:$ink!;border-color:$line!}
+.hero{padding:64px 0 40px} .kicker{margin:0 0 12px;color:$accent!;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+h1{margin:0;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.04em;max-width:800px} .lead{margin:20px 0 28px;max-width:680px;color:$muted!;font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:24px 0 64px}
+.card{background:$surface!;border:1px solid $line!;border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(22,163,74,.05)} .card h3{margin:0 0 8px} .card p{margin:0;color:$muted!}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:32px;border:1px solid $line!;background:#fff;border-radius:24px;margin-bottom:56px} .cta h2{margin:0;font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:-.03em}
+.footer{padding:0 0 40px;color:$muted!}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.links{display:none}.cta{flex-direction:column;align-items:flex-start}}
