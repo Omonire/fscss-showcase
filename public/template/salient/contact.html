@@ -1,0 +1,37 @@
+<!-- Engineered by Omonire (github.com/omonire) -->
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Salient FSCSS</title>
+<meta name="description" content="Free FSCSS SaaS template built strictly with FSCSS.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Salient FSCSS Template"><meta property="og:description" content="Free FSCSS SaaS landing page template. Built strictly with FSCSS.">
+<meta property="og:image" content="/og/salient.png"><meta property="og:url" content="https://fscss-showcase.vercel.app/template/salient">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="/og/salient.png">
+</head><body>
+<header class="site-header"><nav class="nav container">
+<a class="brand" href="/template/salient"><span class="brand-mark"></span>Salient<span class="brand-fscss">.fscss</span></a>
+<div class="nav-links"><a href="/template/salient/features.html">Features</a><a href="/template/salient/pricing.html">Pricing</a><a href="/template/salient/contact.html">Contact</a></div>
+<a class="btn btn-primary" href="/template/salient/contact.html">Get started</a>
+</nav></header><main>
+
+<section class="section container"><p class="eyebrow">Contact</p><h1>Let's get your account ready.</h1>
+<div class="grid-2" style="margin-top:32px">
+<article class="card"><h3>Send a message</h3>
+<form id="contactForm" class="stack">
+<label>Full name<input class="input" name="name" required></label>
+<label>Email<input class="input" name="email" type="email" required></label>
+<label>Plan<input class="input" name="plan" id="planField" placeholder="Starter / Growth / Scale"></label>
+<label>Message<textarea class="input" name="message" rows="4" required>Create my FSCSS demo account.</textarea></label>
+<button class="btn btn-primary" type="submit">Send message</button>
+<p id="contactStatus" class="status"></p>
+</form></article>
+<article class="card"><h3>Why FSCSS?</h3><p>FSCSS keeps styling readable with variables, arrays, and reusable blocks. This demo uses a simple API endpoint for form submissions.</p><p style="margin-top:12px"><a href="/" class="btn btn-ghost">Back to showcase</a></p></article>
+</div></section>
+</main>
+<footer class="footer container"><p>Made with FSCSS by Omonire. Free for the community. <a href="https://github.com/Omonire/fscss-salient">GitHub repo</a> ? <a href="/">FSCSS Showcase</a></p></footer>
+<script src="/shared/demo.js"></script><script>
+const plan=new URLSearchParams(location.search).get('plan'); if(plan) document.getElementById('planField').value=plan;
+bindDemoForm('contactForm','contactStatus','/api/contact',function(f){return {name:f.name.value,email:f.email.value,message:'Plan: '+f.plan.value+'\n'+f.message.value};});
+</script></body></html>

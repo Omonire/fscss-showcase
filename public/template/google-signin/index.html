@@ -1,35 +1,34 @@
 <!-- Engineered by Omonire (github.com/omonire) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sign in - FSCSS Template</title><meta name="description" content="Free FSCSS Google sign-in redesign concept template."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">  <meta property="og:title" content="FSCSS Google Sign-In Template">
-  <meta property="og:description" content="Free FSCSS Google sign-in redesign concept template.">
-  <meta property="og:image" content="/og/google-signin.png">
-  <meta property="og:url" content="https://fscss-showcase.vercel.app/template/google-signin">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FSCSS Google Sign-In Template">
-  <meta name="twitter:description" content="Free FSCSS Google sign-in redesign concept template.">
-  <meta name="twitter:image" content="/og/google-signin.png">
-</head>
-<body>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sign in - FSCSS Template</title>
+<meta name="description" content="Free FSCSS Google sign-in redesign concept template.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<meta property="og:title" content="FSCSS Google Sign-In Template"><meta property="og:description" content="Free FSCSS Google sign-in redesign concept template."><meta property="og:image" content="/og/google-signin.png"><meta property="og:url" content="https://fscss-showcase.vercel.app/template/google-signin"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="/og/google-signin.png">
+</head><body>
 <main class="page">
   <section class="brand-side">
     <p class="eyebrow">FSCSS Template</p>
     <h1>Sign in with a cleaner, calmer experience.</h1>
-    <p class="lead">A redesigned sign-in concept inspired by modern Google sign-in flow. Simple, accessible, and built with FSCSS.</p>
-    <p class="note">Free for the community. <a href="https://github.com/Omonire/fscss-showcase">GitHub repo</a> · <a href="/">All templates</a></p>
+    <p class="lead">A full FSCSS sign-in demo flow. Simple, accessible, and built strictly with FSCSS.</p>
+    <p class="note">Free for the community. <a href="https://github.com/Omonire/fscss-showcase">GitHub repo</a> ? <a href="/">All templates</a></p>
   </section>
   <section class="card" aria-label="Sign in form">
     <div class="logo" aria-hidden="true"><span class="g1">G</span><span class="g2">o</span><span class="g3">o</span><span class="g4">g</span><span class="g5">l</span><span class="g6">e</span></div>
-    <h2>Sign in</h2>
-    <p class="sub">Use your Google Account</p>
-    <label class="field"><span>Email or phone</span><input type="text" placeholder="you@example.com"></label>
-    <a class="link" href="#">Forgot email?</a>
-    <p class="hint">Not your computer? Use Guest mode to sign in privately.</p>
-    <a class="link" href="#">Learn more</a>
-    <div class="actions">
-      <a class="link" href="/">Back</a>
-      <button class="next" type="button">Next</button>
-    </div>
+    <h2>Sign in</h2><p class="sub">Use your Google Account</p>
+    <form id="signinForm">
+      <label class="field"><span>Email or phone</span><input name="email" type="email" placeholder="you@example.com" required></label>
+      <a class="link" href="/template/google-signin/help.html">Forgot email?</a>
+      <p class="hint">Not your computer? Use Guest mode to sign in privately.</p>
+      <a class="link" href="/template/google-signin/help.html">Learn more</a>
+      <div class="actions"><a class="link" href="/template/google-signin/create-account.html">Create account</a><button class="next" type="submit">Next</button></div>
+      <p id="signinStatus" class="status"></p>
+    </form>
     <div class="divider"><span>or</span></div>
-    <button class="google-btn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.2-.9 2.2-2 2.9l3.2 2.5c1.9-1.8 3-4.4 3-7.5 0-.7-.1-1.4-.2-2H12z"/><path fill="#34A853" d="M12 22c2.7 0 5-0.9 6.7-2.5l-3.2-2.5c-.9.6-2 .9-3.5.9-2.7 0-5-1.8-5.8-4.3H2.9v2.6C4.6 19.8 8 22 12 22z"/><path fill="#4A90E2" d="M6.2 13.6c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8V7.4H2.9C2.3 8.7 2 10.1 2 11.8s.3 3.1.9 4.4l3.3-2.6z"/><path fill="#FBBC05" d="M12 6.1c1.5 0 2.8.5 3.8 1.5l2.8-2.8C16.9 3.2 14.7 2 12 2 8 2 4.6 4.2 2.9 7.4l3.3 2.6c.8-2.5 3.1-3.9 5.8-3.9z"/></svg>Continue with Google</button>
+    <button class="google-btn" id="googleDemo" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.2-.9 2.2-2 2.9l3.2 2.5c1.9-1.8 3-4.4 3-7.5 0-.7-.1-1.4-.2-2H12z"/><path fill="#34A853" d="M12 22c2.7 0 5-0.9 6.7-2.5l-3.2-2.5c-.9.6-2 .9-3.5.9-2.7 0-5-1.8-5.8-4.3H2.9v2.6C4.6 19.8 8 22 12 22z"/><path fill="#4A90E2" d="M6.2 13.6c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8V7.4H2.9C2.3 8.7 2 10.1 2 11.8s.3 3.1.9 4.4l3.3-2.6z"/><path fill="#FBBC05" d="M12 6.1c1.5 0 2.8.5 3.8 1.5l2.8-2.8C16.9 3.2 14.7 2 12 2 8 2 4.6 4.2 2.9 7.4l3.3 2.6c.8-2.5 3.1-3.9 5.8-3.9z"/></svg>Continue with Google (demo)</button>
   </section>
 </main>
+<script src="/shared/demo.js"></script>
+<script>
+bindDemoForm('signinForm','signinStatus','/api/auth/google',function(f){return {email:f.email.value};},function(json){ if(json.redirect){ location.href=json.redirect; }});
+document.getElementById('googleDemo').onclick=function(){ postDemo('/api/auth/google',{email:'demo@fscss.dev'}).then(function(j){location.href=j.redirect;}).catch(function(e){document.getElementById('signinStatus').textContent=e.message;document.getElementById('signinStatus').className='status err';}); };
+</script>
 </body></html>

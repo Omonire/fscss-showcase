@@ -17,3 +17,10 @@ h1{margin:0;font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.08;letter-spacing:-
 .cta{margin-bottom:40px;padding:32px;background:#fff;border:1px solid var(--line);border-radius:24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
 .footer{padding:0 0 40px;color:var(--muted)} .footer a{color:var(--accent);font-weight:600}
 @media(max-width:900px){.hero,.cards{grid-template-columns:1fr}.nav nav{display:none}.cta{flex-direction:column;align-items:start}}
+.page-pad { padding-top: 48px; }
+.stack { display:grid; gap:12px; margin-top:12px; }
+.stack label { display:grid; gap:6px; font-size:.9rem; color:var(--muted); }
+.input { width:100%; padding:12px 14px; border:1px solid var(--line); border-radius:12px; font:inherit; }
+.status { margin:0; font-size:.9rem; color:var(--muted); min-height:1.3em; } .status.ok{color:#166534;} .status.err{color:#dc2626;}
+.logo { text-decoration:none; color:inherit; }
+.footer { padding:0 0 40px; color:var(--muted); } .footer a { color:var(--accent); font-weight:600; text-decoration:none; }

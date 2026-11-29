@@ -65,3 +65,20 @@ h1 { margin: 0; font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.08; letter
   .topbar { flex-direction: column; align-items: start; }
   .nav-pill { flex-wrap: wrap; }
 }
+
+
+/* Extra pages */
+.section-block { padding: 8px 0 40px; }
+.section-block h2 { margin: 0 0 20px; font-size: 1.8rem; letter-spacing: -.03em; }
+.info-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:20px; }
+@softCard(.info-card)
+.info-card { padding:24px; }
+.info-card h3 { margin:0 0 8px; font-size:1.1rem; }
+.info-card p { margin:0 0 10px; color:$muted!; }
+.stack { display:grid; gap:12px; margin-top:12px; }
+.stack label { display:grid; gap:6px; font-size:.9rem; color:$muted!; }
+.input { width:100%; padding:11px 12px; border:1px solid #d4d4d8; border-radius:12px; font:inherit; }
+.btn-dark { padding:11px 14px; border:0; border-radius:12px; background:$ink!; color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+.status { margin:0; font-size:.9rem; color:$muted!; min-height:1.3em; } .status.ok{color:#166534;} .status.err{color:#dc2626;}
+.avatar { text-decoration:none; }
+@media (max-width: 900px) { .info-grid { grid-template-columns:1fr; } }

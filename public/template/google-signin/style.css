@@ -20,3 +20,8 @@ h2{margin:0;font-size:2rem;font-weight:500} .sub{margin:8px 0 28px;color:var(--i
 .google-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-weight:600;cursor:pointer}
 .google-btn svg{width:20px;height:20px}
 @media(max-width:900px){.page{grid-template-columns:1fr;min-height:auto}.card{max-width:480px}}
+.status { margin:12px 0 0; font-size:.9rem; color:var(--muted); min-height:1.3em; } .status.ok{color:#166534;} .status.err{color:#dc2626;}
+.dash-list { display:grid; gap:12px; margin:24px 0; }
+.dash-item { display:flex; justify-content:space-between; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); color:var(--muted); }
+.dash-item strong { color:var(--ink); }
+.link-btn { text-decoration:none; display:inline-flex; align-items:center; }

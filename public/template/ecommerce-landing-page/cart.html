@@ -1,0 +1,18 @@
+<!-- Engineered by Omonire (github.com/omonire) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart - FSCSS Shop</title><meta name="description" content="Free FSCSS ecommerce template built strictly with FSCSS.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<meta property="og:image" content="/og/ecommerce.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="/og/ecommerce.png"></head><body>
+<header class="nav container"><a class="logo" href="/template/ecommerce-landing-page">FSCSS<span>Shop</span></a><nav><a href="/template/ecommerce-landing-page/products.html">Products</a><a href="/template/ecommerce-landing-page/cart.html">Cart</a><a href="/template/ecommerce-landing-page/about.html">About</a></nav><a class="btn" href="/template/ecommerce-landing-page/products.html">Shop now</a></header>
+
+<section class="container section page-pad"><p class="eyebrow">Cart</p><h1>Your cart</h1>
+<div class="cart-grid" style="margin-top:24px">
+<article class="product cart-card"><h3 id="itemName">Canvas Bag</h3><p>Qty: 1</p><p class="price" style="margin-top:12px">$45</p></article>
+<article class="product cart-card"><h3>Checkout (demo)</h3>
+<form id="orderForm" class="stack"><label>Name<input class="input" name="name" required></label><label>Email<input class="input" name="email" type="email" required></label><label>Address<input class="input" name="address" required></label><button class="btn" type="submit">Place demo order</button><p id="orderStatus" class="status"></p></form>
+</article></div></section>
+<footer class="footer container"><p>Made with FSCSS by Omonire. Free for the community. <a href="https://github.com/Omonire/fscss-showcase">GitHub repo</a> ? <a href="/">FSCSS Showcase</a></p></footer><script src="/shared/demo.js"></script><script>
+const item=new URLSearchParams(location.search).get('item'); if(item) document.getElementById('itemName').textContent=item;
+bindDemoForm('orderForm','orderStatus','/api/order',function(f){return {item:document.getElementById('itemName').textContent,name:f.name.value,email:f.email.value};});
+</script></body></html>

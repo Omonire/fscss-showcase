@@ -1,0 +1,14 @@
+<!-- Engineered by Omonire (github.com/omonire) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admissions - FSCSS Academy</title><meta name="description" content="Free FSCSS school website template built strictly with FSCSS.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<meta property="og:image" content="/og/school.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="/og/school.png"></head><body>
+<header class="nav container"><a class="logo" href="/template/school-landing-page">FSCSS<span>Academy</span></a><nav><a href="/template/school-landing-page/programs.html">Programs</a><a href="/template/school-landing-page/admissions.html">Admissions</a><a href="/template/school-landing-page/contact.html">Contact</a></nav><a class="btn" href="/template/school-landing-page/admissions.html">Apply now</a></header>
+
+<section class="container section page-pad"><p class="eyebrow">Admissions</p><h1>Apply to FSCSS Academy.</h1>
+<div class="cards" style="margin-top:24px;grid-template-columns:1fr 1fr">
+<article class="card"><h3>Application form</h3><form id="admissionForm" class="stack"><label>Parent name<input class="input" name="name" required></label><label>Email<input class="input" name="email" type="email" required></label><label>Student name<input class="input" name="student" required></label><label>Message<textarea class="input" name="message" rows="4" required>I would like to apply for admission.</textarea></label><button class="btn" type="submit">Submit application</button><p id="admissionStatus" class="status"></p></form></article>
+<article class="card"><h3>What to expect</h3><p>Our admissions team will review your demo request and respond with next steps. This is a demo form powered by the showcase API.</p></article>
+</div></section>
+<footer class="footer container"><p>Made with FSCSS by Omonire. Free for the community. <a href="https://github.com/Omonire/fscss-showcase">GitHub repo</a> ? <a href="/">FSCSS Showcase</a></p></footer><script src="/shared/demo.js"></script><script>bindDemoForm('admissionForm','admissionStatus','/api/contact',function(f){return {name:f.name.value,email:f.email.value,message:'Student: '+f.student.value+'\n'+f.message.value};});</script></body></html>
