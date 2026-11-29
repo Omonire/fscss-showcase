@@ -8,7 +8,7 @@
   <meta name="description" content="Explore free FSCSS templates: SaaS, personal, ecommerce, school, and sign-in demos. Built strictly with FSCSS for the community.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <meta property="og:title" content="FSCSS Showcase - Free Community Templates Built with FSCSS">
   <meta property="og:description" content="Explore free FSCSS templates: SaaS, personal, ecommerce, school, and sign-in demos. Built strictly with FSCSS for the community.">
@@ -29,78 +29,102 @@
     </div>
   </div>
 
-  <div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div>
   <header class="nav wrap">
     <a class="brand" href="/"><span class="logo">F</span>FSCSS Showcase</a>
     <nav class="nav-links"><a href="#templates">Templates</a><a href="#why">Why FSCSS</a><a href="https://github.com/Omonire/fscss-showcase">GitHub</a></nav>
     <a class="btn primary small" href="#templates">Explore</a>
   </header>
 
-  <main class="wrap">
+  <main>
     <section class="hero">
-      <p class="kicker">Free for the community</p>
-      <h1>Welcome to the world of <span class="grad">FSCSS</span>.</h1>
-      <p class="lead">Beautiful, real template demos built <strong>strictly with FSCSS</strong>. Browse, learn, copy, and ship. No framework noise — just FSCSS.</p>
-      <div class="actions">
-        <a class="btn primary" href="#templates">Browse templates</a>
-        <a class="btn ghost" href="https://github.com/Omonire/fscss-showcase">View repo</a>
+      <div class="bubbles" aria-hidden="true">
+        <span class="bub b1"></span><span class="bub b2"></span><span class="bub b3"></span>
+        <span class="bub b4"></span><span class="bub b5"></span><span class="bub b6"></span>
       </div>
-      <div class="stats">
-        <div class="stat"><p class="num">5+</p><p>Live demos</p></div>
-        <div class="stat"><p class="num">100%</p><p>FSCSS only</p></div>
-        <div class="stat"><p class="num">Free</p><p>For community</p></div>
+      <div class="hero-inner wrap">
+        <p class="kicker">Free for the community</p>
+        <h1>Refresh your web<br>with <span class="pop">FSCSS</span>.</h1>
+        <p class="lead">Real template demos built <strong>strictly with FSCSS</strong>. Browse, learn, copy, and ship. No framework noise — just FSCSS.</p>
+        <div class="actions">
+          <a class="btn light" href="#templates">Browse templates</a>
+          <a class="btn outline" href="https://github.com/Omonire/fscss-showcase">View repo</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><p class="num">35</p><p>Live demos</p></div>
+          <div class="stat"><p class="num">100%</p><p>FSCSS only</p></div>
+          <div class="stat"><p class="num">Free</p><p>For community</p></div>
+        </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C240,120 480,0 720,32 C960,64 1200,120 1440,56 L1440,120 L0,120 Z"></path>
+      </svg>
     </section>
 
-    <section id="templates" class="section">
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>STRICTLY FSCSS</span><span>FREE FOR THE COMMUNITY</span><span>NO TAILWIND</span><span>NO BOOTSTRAP</span><span>BUILD &amp; SHIP</span>
+        <span>STRICTLY FSCSS</span><span>FREE FOR THE COMMUNITY</span><span>NO TAILWIND</span><span>NO BOOTSTRAP</span><span>BUILD &amp; SHIP</span>
+      </div>
+    </div>
+
+    <section id="templates" class="section wrap">
       <div class="section-head">
         <p class="kicker">Templates</p>
         <h2>Pick a demo. Open the code. Build yours.</h2>
       </div>
-      <div class="grid">
+
+      <div class="grid" id="gridTop">
         <a class="card" href="/template/salient"><div class="thumb t1"></div><div class="card-body"><p class="tag">SaaS</p><h3>Salient</h3><p>Clean SaaS landing page with pricing and CTA.</p><span class="go">Open template →</span></div></a>
         <a class="card" href="/template/spotlight"><div class="thumb t2"></div><div class="card-body"><p class="tag">Portfolio</p><h3>Spotlight</h3><p>Personal website with articles and work timeline.</p><span class="go">Open template →</span></div></a>
         <a class="card" href="/template/ecommerce-landing-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Store</p><h3>Ecommerce</h3><p>Modern product landing page for online shops.</p><span class="go">Open template →</span></div></a>
         <a class="card" href="/template/school-landing-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Education</p><h3>School</h3><p>Friendly school landing page with programs.</p><span class="go">Open template →</span></div></a>
         <a class="card" href="/template/google-signin"><div class="thumb t5"></div><div class="card-body"><p class="tag">Auth</p><h3>Google Sign-In</h3><p>Clean sign-in redesign concept demo.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/startup-landing"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Startup</h3><p>Startup landing.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/agency-landing"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Agency</h3><p>Agency services.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/portfolio-minimal"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Portfolio</h3><p>Minimal portfolio.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/blog-home"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>Blog</h3><p>Blog homepage.</p><span class="go">Open template →</span></div></a>
+      </div>
 
-        <a class="card" href="/template/startup-landing"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Startup</h3><p>Startup landing.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/agency-landing"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Agency</h3><p>Agency services.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/portfolio-minimal"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Portfolio</h3><p>Minimal portfolio.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/blog-home"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>Blog</h3><p>Blog homepage.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/restaurant"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Restaurant</h3><p>Menu landing.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/real-estate"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Real Estate</h3><p>Property listings.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/travel"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Travel</h3><p>Destination page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/fitness"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Fitness</h3><p>Gym landing.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/saas-dashboard"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>SaaS Dashboard</h3><p>Dashboard preview.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/product-launch"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Product Launch</h3><p>Launch page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/app-download"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>App Download</h3><p>App landing.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/event"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Event</h3><p>Conference page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/nonprofit"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Nonprofit</h3><p>Donation landing.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/photography"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>Photography</h3><p>Photo portfolio.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/podcast"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Podcast</h3><p>Podcast page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/newsletter"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Newsletter</h3><p>Signup page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/pricing-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Pricing</h3><p>Pricing page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/contact-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Contact</h3><p>Contact page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/faq-page"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>FAQ</h3><p>FAQ page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/docs-home"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Docs</h3><p>Docs home.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/career-page"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Careers</h3><p>Jobs page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/login-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Login</h3><p>Login page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/signup-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Signup</h3><p>Signup page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/404-page"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>404</h3><p>Not found page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/coming-soon"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Coming Soon</h3><p>Launch soon.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/testimonial-page"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Testimonials</h3><p>Testimonials.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/feature-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Features</h3><p>Features page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/team-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Team</h3><p>Team page.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/checkout-page"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>Checkout</h3><p>Checkout demo.</p><span class="go">Open template ?</span></div></a>
-        <a class="card" href="/template/dashboard-analytics"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Analytics</h3><p>Analytics dashboard.</p><span class="go">Open template ?</span></div></a>
+      <div class="grid more-grid" id="moreGrid" hidden>
+        <a class="card" href="/template/restaurant"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Restaurant</h3><p>Menu landing.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/real-estate"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Real Estate</h3><p>Property listings.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/travel"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Travel</h3><p>Destination page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/fitness"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Fitness</h3><p>Gym landing.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/saas-dashboard"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>SaaS Dashboard</h3><p>Dashboard preview.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/product-launch"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Product Launch</h3><p>Launch page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/app-download"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>App Download</h3><p>App landing.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/event"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Event</h3><p>Conference page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/nonprofit"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Nonprofit</h3><p>Donation landing.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/photography"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>Photography</h3><p>Photo portfolio.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/podcast"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Podcast</h3><p>Podcast page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/newsletter"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Newsletter</h3><p>Signup page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/pricing-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Pricing</h3><p>Pricing page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/contact-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Contact</h3><p>Contact page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/faq-page"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>FAQ</h3><p>FAQ page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/docs-home"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Docs</h3><p>Docs home.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/career-page"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Careers</h3><p>Jobs page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/login-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Login</h3><p>Login page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/signup-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Signup</h3><p>Signup page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/404-page"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>404</h3><p>Not found page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/coming-soon"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Coming Soon</h3><p>Launch soon.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/testimonial-page"><div class="thumb t2"></div><div class="card-body"><p class="tag">Case</p><h3>Testimonials</h3><p>Testimonials.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/feature-page"><div class="thumb t3"></div><div class="card-body"><p class="tag">Case</p><h3>Features</h3><p>Features page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/team-page"><div class="thumb t4"></div><div class="card-body"><p class="tag">Case</p><h3>Team</h3><p>Team page.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/checkout-page"><div class="thumb t5"></div><div class="card-body"><p class="tag">Case</p><h3>Checkout</h3><p>Checkout demo.</p><span class="go">Open template →</span></div></a>
+        <a class="card" href="/template/dashboard-analytics"><div class="thumb t1"></div><div class="card-body"><p class="tag">Case</p><h3>Analytics</h3><p>Analytics dashboard.</p><span class="go">Open template →</span></div></a>
+      </div>
+
+      <div class="more-wrap">
+        <button class="btn more-btn" id="viewMore" type="button" aria-controls="moreGrid" aria-expanded="false">View more templates</button>
       </div>
     </section>
 
-    <section id="why" class="section why">
-      <div class="why-card"><h3>Strictly FSCSS</h3><p>Every template here is styled with FSCSS. No other styling framework promotion.</p></div>
-      <div class="why-card"><h3>Free for community</h3><p>Use, learn, remix, and share. Built to help FSCSS grow.</p></div>
-      <div class="why-card"><h3>Deploy anywhere</h3><p>Simple static/template server setup for Vercel or Render.</p></div>
+    <section id="why" class="why-section">
+      <div class="wrap why">
+        <div class="why-card"><h3>Strictly FSCSS</h3><p>Every template here is styled with FSCSS. No other styling framework promotion.</p></div>
+        <div class="why-card"><h3>Free for community</h3><p>Use, learn, remix, and share. Built to help FSCSS grow.</p></div>
+        <div class="why-card"><h3>Deploy anywhere</h3><p>Simple static/template server setup for Vercel or Render.</p></div>
+      </div>
     </section>
   </main>
 
@@ -116,6 +140,15 @@
   <script>
     var popup = document.getElementById("fscssPopup");
     document.getElementById("closePopup").onclick = function () { popup.className = "popup hidden"; };
+
+    var more = document.getElementById("moreGrid");
+    var btn = document.getElementById("viewMore");
+    btn.onclick = function () {
+      var open = more.hasAttribute("hidden");
+      if (open) { more.removeAttribute("hidden"); } else { more.setAttribute("hidden", ""); }
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Show less" : "View more templates";
+    };
   </script>
 </body>
 </html>
