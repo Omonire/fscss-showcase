@@ -1,0 +1,22 @@
+/* Engineered by Omonire (github.com/omonire) */
+:root{--background: #f6f8fc;} :root{--ink:#1f1f1f;} :root{--muted:#5f6368;} :root{--line:#dadce0;} :root{--blue:#1a73e8;} :root{--surface:#fff;}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+.page{width:min(980px,calc(100% - 40px));margin:40px auto;min-height:calc(100vh - 80px);display:grid;grid-template-columns:1fr 450px;gap:32px;align-items:center}
+.eyebrow{margin:0 0 12px;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+h1{margin:0;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;letter-spacing:-.03em;max-width:560px}
+.lead,.note{margin:20px 0 0;color:var(--muted);font-size:1.05rem;max-width:540px} .note a{color:var(--blue);font-weight:600;text-decoration:none}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:40px;box-shadow:0 1px 2px rgba(60,64,67,.1)}
+.logo{font-size:2rem;font-weight:700;letter-spacing:-.04em;margin-bottom:12px}
+.g1,.g4{color:#4285f4}.g2,.g6{color:#ea4335}.g3{color:#fbbc05}.g5{color:#34a853}
+h2{margin:0;font-size:2rem;font-weight:500} .sub{margin:8px 0 28px;color:var(--ink)}
+.field{display:block} .field span{display:block;font-size:.85rem;color:var(--muted);margin-bottom:8px}
+.field input{width:100%;padding:15px 14px;border:1px solid var(--line);border-radius:8px;font:inherit}
+.link{color:var(--blue);text-decoration:none;font-weight:600;font-size:.95rem;display:inline-block;margin-top:12px}
+.hint{margin:28px 0 0;color:var(--muted);font-size:.92rem}
+.actions{display:flex;justify-content:space-between;align-items:center;margin-top:36px}
+.next{background:var(--blue);color:#fff;border:0;padding:11px 24px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer}
+.divider{display:flex;align-items:center;gap:12px;color:var(--muted);margin:24px 0;font-size:.9rem}
+.divider::before,.divider::after{content:"";height:1px;background:var(--line);flex:1}
+.google-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-weight:600;cursor:pointer}
+.google-btn svg{width:20px;height:20px}
+@media(max-width:900px){.page{grid-template-columns:1fr;min-height:auto}.card{max-width:480px}}

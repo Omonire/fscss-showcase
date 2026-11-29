@@ -1,0 +1,78 @@
+<!-- Engineered by Omonire (github.com/omonire) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotlight FSCSS Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="avatar">O</div>
+      <nav class="nav-pill">
+        <a href="#about">About</a><a href="#articles">Articles</a><a href="#work">Work</a><a href="#newsletter">Newsletter</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="about">
+      <p class="eyebrow">FSCSS Spotlight</p>
+      <h1>Software designer, builder, and open-source tinkerer.</h1>
+      <p class="lead">I build clean web experiences and developer tools. This FSCSS showcase demonstrates a personal site layout with simple tokens, reusable blocks, and fast styling.</p>
+      <div class="socials">
+        <a href="#">GitHub</a><a href="#">X</a><a href="#">LinkedIn</a>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <div class="articles" id="articles">
+        <article class="article">
+          <p class="date">May 2026</p>
+          <h2>Making FSCSS feel familiar to new developers</h2>
+          <p>A practical approach to teaching FSCSS through real templates and small, readable examples.</p>
+          <a class="read" href="#">Read article →</a>
+        </article>
+        <article class="article">
+          <p class="date">April 2026</p>
+          <h2>Design tokens with FSCSS variables</h2>
+          <p>How one set of values can control color, spacing, and personality across a whole page.</p>
+          <a class="read" href="#">Read article →</a>
+        </article>
+        <article class="article">
+          <p class="date">March 2026</p>
+          <h2>From idea to polished demo</h2>
+          <p>Why small, focused showcases help people understand a styling tool faster than docs alone.</p>
+          <a class="read" href="#">Read article →</a>
+        </article>
+      </div>
+
+      <aside class="side">
+        <section class="side-card" id="newsletter">
+          <h3>Stay up to date</h3>
+          <p>Get notified when I publish something new, unsubscribe anytime.</p>
+          <form class="signup" onsubmit="event.preventDefault()">
+            <input type="email" placeholder="Email address" aria-label="Email address">
+            <button type="submit">Join</button>
+          </form>
+        </section>
+        <section class="side-card" id="work">
+          <h3>Work</h3>
+          <ul class="work-list">
+            <li><span class="dot"></span><div><p class="work-name">FSCSS</p><p class="work-role">Open source contributor</p></div><span class="work-date">2026</span></li>
+            <li><span class="dot alt"></span><div><p class="work-name">Dev-tempo</p><p class="work-role">Challenge builder</p></div><span class="work-date">2026</span></li>
+            <li><span class="dot"></span><div><p class="work-name">Community</p><p class="work-role">Developer educator</p></div><span class="work-date">Now</span></li>
+          </ul>
+        </section>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <p>Made with FSCSS by Omonire. Free for the community. <a href="https://github.com/Omonire/fscss-spotlight">View GitHub repo</a> ? <a href="/">FSCSS Showcase</a></p>
+    </footer>
+  </main>
+</body>
+</html>

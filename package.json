@@ -1,0 +1,14 @@
+{
+  "name": "fscss-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FSCSS showcase server with free community templates",
+  "scripts": {
+    "build": "python build_style.py",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
