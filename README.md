@@ -1,6 +1,6 @@
-# FSCSS Showcase
+# FSCSS Hub
 
-**FSCSS Showcase** is a free community website with HTML/CSS template demos built **only with FSCSS**.  
+**FSCSS Hub** is a free community website with HTML/CSS template demos built **only with FSCSS**.  
 Live-style route structure: `/template/{template-name}`.
 
 ## Live Templates
@@ -10,7 +10,7 @@ Live-style route structure: `/template/{template-name}`.
 - `/template/school-landing-page` - school website
 - `/template/google-signin` - Google sign-in redesign concept
 
-## Why FSCSS Showcase
+## Why FSCSS Hub
 - Built strictly with **FSCSS** (no Tailwind, no Bootstrap, no CSS framework replacement in templates)
 - Free for the community to use, learn from, and remix
 - Simple deploy on **Vercel** or **Render**
