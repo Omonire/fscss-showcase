@@ -56,6 +56,11 @@ app.post("/api/order", function (req, res) {
   ok(res, { message: "Demo order placed for " + item + "." });
 });
 
+// Full template listing page.
+app.get(["/templates", "/templates/"], function (req, res) {
+  res.sendFile(path.join(publicDir, "templates.html"));
+});
+
 // Template routes.
 app.get("/template/:slug", function (req, res) {
   res.sendFile(path.join(publicDir, "template", req.params.slug, "index.html"));
