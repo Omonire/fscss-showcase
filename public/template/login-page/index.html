@@ -1,18 +1,21 @@
 <!-- Engineered by Omonire (github.com/omonire) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Login Page - FSCSS Template</title><meta name="description" content="Simple login page built strictly with FSCSS.">
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - FSCSS Template</title>
+<meta name="description" content="A login page template built with FSCSS.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<nav class="nav wrap"><a class="brand" href="/template/login-page">FSCSS<span>Login</span></a><div class="links"><a href="/">Cases</a><a href="https://github.com/Omonire/fscss-showcase">GitHub</a></div><a class="btn" href="#cta">Get started</a></nav>
-<main class="wrap">
-<section class="hero"><p class="kicker">FSCSS Template</p><h1>Login Page</h1><p class="lead">Simple login page. Built strictly with FSCSS and free for the community.</p><div class="actions"><a class="btn" href="#features">Explore</a><a class="btn ghost" href="/">All cases</a></div></section>
-<section id="features" class="grid">
-<article class="card"><h3>FSCSS Only</h3><p>Styled with FSCSS variables and reusable blocks.</p></article>
-<article class="card"><h3>Responsive</h3><p>Clean layout that works on mobile and desktop.</p></article>
-<article class="card"><h3>Free</h3><p>Open for the community to learn and remix.</p></article>
-</section>
-<section class="cta" id="cta"><h2>Ready to use this FSCSS case?</h2><a class="btn" href="https://github.com/Omonire/fscss-showcase">View repo</a></section>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav class="nav wrap"><a class="brand" href="/template/login-page">FSCSS<span>Login</span></a><div class="links"><a href="#features">Features</a><a href="#about">About</a><a href="#contact">Contact</a></div><a class="btn sm" href="#contact">Sign in</a></nav>
+<main>
+  <section class="hero wrap"><p class="kicker">FSCSS Template</p><h1>Sign in to your account</h1><p class="lead">Access your dashboard and continue where you left off.</p><div class="actions"><a class="btn" href="#contact">Sign in</a><a class="btn ghost" href="/">All cases</a></div><div class="stats"><div class="stat"><p class="stat-n">100%</p><p class="stat-l">FSCSS</p></div><div class="stat"><p class="stat-n">Free</p><p class="stat-l">Community</p></div><div class="stat"><p class="stat-n">Fast</p><p class="stat-l">To customize</p></div></div></section>
+  <section class="section wrap" id="features"><p class="kicker">Features</p><h2>Everything you need</h2><div class="grid"><article class="card"><div class="icon"></div><h3>Secure</h3><p>Clean form design.</p></article><article class="card"><div class="icon"></div><h3>Fast</h3><p>Accessible layout.</p></article><article class="card"><div class="icon"></div><h3>Simple</h3><p>Demo-ready.</p></article></div></section>
+  <section class="section wrap about" id="about"><div><p class="kicker">About</p><h2>Welcome back</h2><p class="muted">A login page template built with FSCSS. This case is built strictly with FSCSS and is free for the community to use and remix.</p></div><div class="about-box"><p class="about-big">Built with <span>FSCSS</span></p><p class="muted">No Tailwind. No Bootstrap. Just FSCSS.</p></div></section>
+  
+  <section class="section wrap" id="contact"><div class="contact-card"><div><p class="kicker">Account</p><h2>Sign in to your account</h2><p class="muted">Access your dashboard and continue where you left off.</p></div>
+  <form id="demoForm" class="form"><label>Email<input class="input" name="email" type="email" required></label><label>Password<input class="input" name="password" type="password" required></label><button class="btn" type="submit">Sign in</button><p id="demoStatus" class="status"></p></form></div></section>
 </main>
-<footer class="footer wrap"><p>Made with FSCSS by Omonire. Free for the community.</p></footer>
+<footer class="footer wrap"><p>Made with FSCSS by Omonire. Free for the community.</p><div class="flinks"><a href="https://github.com/Omonire/fscss-showcase">GitHub</a><a href="/">All cases</a></div></footer>
+<script src="/shared/demo.js"></script><script>bindDemoForm('demoForm','demoStatus','/api/auth/google',function(f){return {email:f.email.value};},function(j){if(j.redirect)location.href=j.redirect;else{document.getElementById('demoStatus').textContent='Demo sign-in successful.';}});</script>
 </body></html>

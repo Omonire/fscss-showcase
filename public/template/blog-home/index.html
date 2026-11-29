@@ -1,18 +1,21 @@
 <!-- Engineered by Omonire (github.com/omonire) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog Home - FSCSS Template</title><meta name="description" content="Simple blog homepage built strictly with FSCSS.">
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog - FSCSS Template</title>
+<meta name="description" content="A clean blog homepage template built with FSCSS.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<nav class="nav wrap"><a class="brand" href="/template/blog-home">FSCSS<span>Blog</span></a><div class="links"><a href="/">Cases</a><a href="https://github.com/Omonire/fscss-showcase">GitHub</a></div><a class="btn" href="#cta">Get started</a></nav>
-<main class="wrap">
-<section class="hero"><p class="kicker">FSCSS Template</p><h1>Blog Home</h1><p class="lead">Simple blog homepage. Built strictly with FSCSS and free for the community.</p><div class="actions"><a class="btn" href="#features">Explore</a><a class="btn ghost" href="/">All cases</a></div></section>
-<section id="features" class="grid">
-<article class="card"><h3>FSCSS Only</h3><p>Styled with FSCSS variables and reusable blocks.</p></article>
-<article class="card"><h3>Responsive</h3><p>Clean layout that works on mobile and desktop.</p></article>
-<article class="card"><h3>Free</h3><p>Open for the community to learn and remix.</p></article>
-</section>
-<section class="cta" id="cta"><h2>Ready to use this FSCSS case?</h2><a class="btn" href="https://github.com/Omonire/fscss-showcase">View repo</a></section>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav class="nav wrap"><a class="brand" href="/template/blog-home">FSCSS<span>Blog</span></a><div class="links"><a href="#features">Features</a><a href="#about">About</a><a href="#contact">Contact</a></div><a class="btn sm" href="#contact">Read latest</a></nav>
+<main>
+  <section class="hero wrap"><p class="kicker">FSCSS Template</p><h1>The FSCSS Blog</h1><p class="lead">Insights, tutorials, and stories from the community.</p><div class="actions"><a class="btn" href="#contact">Read latest</a><a class="btn ghost" href="/">All cases</a></div><div class="stats"><div class="stat"><p class="stat-n">100%</p><p class="stat-l">FSCSS</p></div><div class="stat"><p class="stat-n">Free</p><p class="stat-l">Community</p></div><div class="stat"><p class="stat-n">Fast</p><p class="stat-l">To customize</p></div></div></section>
+  <section class="section wrap" id="features"><p class="kicker">Features</p><h2>Everything you need</h2><div class="grid"><article class="card"><div class="icon"></div><h3>Tutorials</h3><p>Readable typography.</p></article><article class="card"><div class="icon"></div><h3>Case studies</h3><p>Simple card layout.</p></article><article class="card"><div class="icon"></div><h3>Updates</h3><p>Community-first content.</p></article></div></section>
+  <section class="section wrap about" id="about"><div><p class="kicker">About</p><h2>Stories, ideas, and updates</h2><p class="muted">A clean blog homepage template built with FSCSS. This case is built strictly with FSCSS and is free for the community to use and remix.</p></div><div class="about-box"><p class="about-big">Built with <span>FSCSS</span></p><p class="muted">No Tailwind. No Bootstrap. Just FSCSS.</p></div></section>
+  
+  <section class="section wrap" id="contact"><div class="contact-card"><div><p class="kicker">Contact</p><h2>Let's work together</h2><p class="muted">Have a question? Send a demo message.</p></div>
+  <form id="demoForm" class="form"><label>Name<input class="input" name="name" required></label><label>Email<input class="input" name="email" type="email" required></label><label>Message<textarea class="input" name="message" rows="4" required>Hello, I'm interested in this template.</textarea></label><button class="btn" type="submit">Read latest</button><p id="demoStatus" class="status"></p></form></div></section>
 </main>
-<footer class="footer wrap"><p>Made with FSCSS by Omonire. Free for the community.</p></footer>
+<footer class="footer wrap"><p>Made with FSCSS by Omonire. Free for the community.</p><div class="flinks"><a href="https://github.com/Omonire/fscss-showcase">GitHub</a><a href="/">All cases</a></div></footer>
+<script src="/shared/demo.js"></script><script>bindDemoForm('demoForm','demoStatus','/api/contact',function(f){return {name:f.name.value,email:f.email.value,message:f.message.value};});</script>
 </body></html>
