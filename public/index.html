@@ -22,109 +22,154 @@
 <body>
   <div class="popup" id="fscssPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
     <div class="popup-card">
-      <p class="kicker">FSCSS Community Notice</p>
+      <p class="eyebrow">FSCSS Community Notice</p>
       <h2 id="popupTitle">Strictly built with FSCSS</h2>
       <p>This showcase was made with <strong>FSCSS only</strong>. No Tailwind, no Bootstrap, no other styling framework. Any promotion in place of FSCSS in this showcase is assumed illegal. It is free for the community to use.</p>
-      <button class="btn primary" id="closePopup" type="button">Enter showcase</button>
+      <button class="btn btn-primary" id="closePopup" type="button">Enter showcase</button>
     </div>
   </div>
 
-  <header class="nav wrap">
-    <a class="brand" href="/"><span class="logo">F</span>FSCSS Showcase</a>
-    <nav class="nav-links"><a href="#templates">Templates</a><a href="#why">Why FSCSS</a><a href="https://github.com/Omonire/fscss-showcase">GitHub</a></nav>
-    <a class="btn primary small" href="#templates">Explore</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><span class="brand-mark">F</span>FSCSS Showcase</a>
+      <nav class="nav-links">
+        <a href="#templates">Templates</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/Omonire/fscss-showcase">GitHub</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="https://github.com/Omonire/fscss-showcase">Star on GitHub</a>
+        <a class="btn btn-primary" href="#templates">Browse templates</a>
+      </div>
+    </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="glow g1" aria-hidden="true"></div>
-      <div class="glow g2" aria-hidden="true"></div>
-      <div class="hero-grid wrap">
-        <div class="hero-copy">
-          <p class="kicker"><span class="live-dot"></span>Free for the community</p>
-          <h1>Build interfaces that <span class="grad">hit different</span>.</h1>
-          <p class="lead">Real template demos built <strong>strictly with FSCSS</strong>. Browse, learn, copy, and ship. No framework noise — just FSCSS.</p>
-          <div class="actions">
-            <a class="btn primary" href="#templates">Browse templates</a>
-            <a class="btn outline" href="https://github.com/Omonire/fscss-showcase">View repo</a>
-          </div>
-          <div class="stats">
-            <div class="stat"><p class="num">36</p><p>Live demos</p></div>
-            <div class="stat"><p class="num">100%</p><p>FSCSS only</p></div>
-            <div class="stat"><p class="num">Free</p><p>For community</p></div>
-          </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <span class="pill"><span class="dot"></span><b>35 free templates</b> · Strictly FSCSS</span>
+        <h1 class="hero-title">Ship beautiful interfaces<br><span class="grad">without the framework noise.</span></h1>
+        <p class="hero-lead">A free, community-built showcase of real templates made <strong>strictly with FSCSS</strong>. Browse, copy the source, and ship — no Tailwind, no Bootstrap.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#templates">Browse templates</a>
+          <a class="btn btn-outline btn-lg" href="https://github.com/Omonire/fscss-showcase">View the repo</a>
         </div>
-
-        <div class="hero-art" aria-hidden="true">
-          <div class="stack">
-            <div class="vinyl v3 tilt" data-tilt><div class="vinyl-art a3"></div><div class="vinyl-meta"><span>Case 03</span><strong>Ecommerce</strong></div></div>
-            <div class="vinyl v2 tilt" data-tilt><div class="vinyl-art a2"></div><div class="vinyl-meta"><span>Case 02</span><strong>Portfolio</strong></div></div>
-            <div class="vinyl v1 tilt" data-tilt><div class="vinyl-art a1"></div><div class="vinyl-meta"><span>Now playing</span><strong>FSCSS Salient</strong></div></div>
-            <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
+        <div class="trust">
+          <span><i>✓</i> 100% FSCSS</span>
+          <span><i>✓</i> Free for the community</span>
+          <span><i>✓</i> Copy, remix, ship</span>
         </div>
       </div>
-    </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>STRICTLY FSCSS</span><span>FREE FOR THE COMMUNITY</span><span>NO TAILWIND</span><span>NO BOOTSTRAP</span><span>BUILD &amp; SHIP</span>
-        <span>STRICTLY FSCSS</span><span>FREE FOR THE COMMUNITY</span><span>NO TAILWIND</span><span>NO BOOTSTRAP</span><span>BUILD &amp; SHIP</span>
-      </div>
-    </div>
-
-    <section id="templates" class="section wrap">
-      <div class="section-head reveal">
-        <p class="kicker">Templates</p>
-        <h2>Pick a demo. Open the code. Build yours.</h2>
-      </div>
-
-      <div class="grid">
-        <a class="card reveal tilt" data-tilt href="/template/salient"><div class="thumb t1"><span class="badge">SaaS</span></div><div class="card-body"><p class="tag">SaaS</p><h3>Salient</h3><p>Clean SaaS landing page with pricing and CTA.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/spotlight"><div class="thumb t2"><span class="badge">Portfolio</span></div><div class="card-body"><p class="tag">Portfolio</p><h3>Spotlight</h3><p>Personal website with articles and work timeline.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/ecommerce-landing-page"><div class="thumb t3"><span class="badge">Store</span></div><div class="card-body"><p class="tag">Store</p><h3>Ecommerce</h3><p>Modern product landing page for online shops.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/school-landing-page"><div class="thumb t4"><span class="badge">Education</span></div><div class="card-body"><p class="tag">Education</p><h3>School</h3><p>Friendly school landing page with programs.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/google-signin"><div class="thumb t5"><span class="badge">Auth</span></div><div class="card-body"><p class="tag">Auth</p><h3>Google Sign-In</h3><p>Clean sign-in redesign concept demo.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/startup-landing"><div class="thumb t2"><span class="badge">Case</span></div><div class="card-body"><p class="tag">Case</p><h3>Startup</h3><p>Startup landing.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/agency-landing"><div class="thumb t3"><span class="badge">Case</span></div><div class="card-body"><p class="tag">Case</p><h3>Agency</h3><p>Agency services.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/portfolio-minimal"><div class="thumb t4"><span class="badge">Case</span></div><div class="card-body"><p class="tag">Case</p><h3>Portfolio</h3><p>Minimal portfolio.</p><span class="go">Open template →</span></div></a>
-        <a class="card reveal tilt" data-tilt href="/template/blog-home"><div class="thumb t5"><span class="badge">Case</span></div><div class="card-body"><p class="tag">Case</p><h3>Blog</h3><p>Blog homepage.</p><span class="go">Open template →</span></div></a>
-      </div>
-
-      <div class="more-wrap reveal">
-        <a class="btn more-btn" href="/templates">View more templates</a>
+      <div class="container">
+        <div class="browser" aria-hidden="true">
+          <div class="browser-bar"><span></span><span></span><span></span><p>fscss-cases.vercel.app</p></div>
+          <div class="browser-body">
+            <div class="mini-grid">
+              <div class="mini m1"><span>SaaS</span><strong>Salient</strong></div>
+              <div class="mini m2"><span>Portfolio</span><strong>Spotlight</strong></div>
+              <div class="mini m3"><span>Store</span><strong>Ecommerce</strong></div>
+              <div class="mini m4"><span>Education</span><strong>School</strong></div>
+              <div class="mini m5"><span>Auth</span><strong>Google Sign-In</strong></div>
+              <div class="mini m6"><span>Startup</span><strong>Launch</strong></div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap band-inner reveal">
-        <h2>Thirty-five cases. One language. <span class="grad">Zero frameworks.</span></h2>
-        <p>Every demo is hand-built with FSCSS. Grab the source, remix it, ship it.</p>
-        <a class="btn primary" href="/templates">See all cases</a>
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><p class="num">35</p><p>Live demos</p></div>
+        <div class="stat"><p class="num">100%</p><p>FSCSS only</p></div>
+        <div class="stat"><p class="num">0</p><p>Other frameworks</p></div>
+        <div class="stat"><p class="num">Free</p><p>For the community</p></div>
       </div>
     </section>
 
-    <section id="why" class="section wrap">
-      <div class="why">
-        <div class="why-card reveal"><h3>Strictly FSCSS</h3><p>Every template here is styled with FSCSS. No other styling framework promotion.</p></div>
-        <div class="why-card reveal"><h3>Free for community</h3><p>Use, learn, remix, and share. Built to help FSCSS grow.</p></div>
-        <div class="why-card reveal"><h3>Deploy anywhere</h3><p>Simple static/template server setup for Vercel or Render.</p></div>
+    <section id="templates" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Templates</p>
+            <h2>Pick a demo. Open the code. Build yours.</h2>
+            <p>Real pages with real layouts — every one authored in FSCSS.</p>
+          </div>
+          <a class="link-arrow" href="/templates">View all templates →</a>
+        </div>
+
+        <div class="tpl-grid">
+          <a class="tpl reveal" href="/template/salient"><div class="tpl-thumb t1"><span class="tpl-badge">SaaS</span></div><div class="tpl-body"><h3>Salient</h3><p>Clean SaaS landing page with pricing and CTA.</p><span class="tpl-open">Open template →</span></div></a>
+          <a class="tpl reveal" href="/template/spotlight"><div class="tpl-thumb t2"><span class="tpl-badge">Portfolio</span></div><div class="tpl-body"><h3>Spotlight</h3><p>Personal website with articles and work timeline.</p><span class="tpl-open">Open template →</span></div></a>
+          <a class="tpl reveal" href="/template/ecommerce-landing-page"><div class="tpl-thumb t3"><span class="tpl-badge">Store</span></div><div class="tpl-body"><h3>Ecommerce</h3><p>Modern product landing page for online shops.</p><span class="tpl-open">Open template →</span></div></a>
+          <a class="tpl reveal" href="/template/school-landing-page"><div class="tpl-thumb t4"><span class="tpl-badge">Education</span></div><div class="tpl-body"><h3>School</h3><p>Friendly school landing page with programs.</p><span class="tpl-open">Open template →</span></div></a>
+          <a class="tpl reveal" href="/template/google-signin"><div class="tpl-thumb t5"><span class="tpl-badge">Auth</span></div><div class="tpl-body"><h3>Google Sign-In</h3><p>Clean sign-in redesign concept demo.</p><span class="tpl-open">Open template →</span></div></a>
+          <a class="tpl reveal" href="/template/startup-landing"><div class="tpl-thumb t6"><span class="tpl-badge">Startup</span></div><div class="tpl-body"><h3>Startup</h3><p>Bold startup landing page for a new launch.</p><span class="tpl-open">Open template →</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Why FSCSS</p>
+            <h2>Everything you need. Nothing you don't.</h2>
+          </div>
+        </div>
+        <div class="features">
+          <div class="feature wide reveal">
+            <div class="feature-ico">F</div>
+            <h3>Strictly FSCSS</h3>
+            <p>Every template here is styled with FSCSS — utility-style shorthands, variables, loops, and reusable blocks. No other styling framework is promoted or required.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-ico">∞</div>
+            <h3>Free for community</h3>
+            <p>Use, learn, remix, and share. Built to help FSCSS grow.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-ico">↑</div>
+            <h3>Deploy anywhere</h3>
+            <p>Simple static/template setup for Vercel or Render.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feature-ico">✦</div>
+            <h3>Readable source</h3>
+            <p>Open the code, see the FSCSS, copy what you need.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta-inner">
+            <h2>Thirty-five cases. One language. Zero frameworks.</h2>
+            <p>Every demo is hand-built with FSCSS. Grab the source, remix it, ship it.</p>
+            <a class="btn btn-primary btn-lg" href="/templates">See all cases</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <p>© 2026 FSCSS Showcase. Built strictly with FSCSS. Free for the community.</p>
-    <div class="repo-links">
-      <a href="https://github.com/Omonire/fscss-salient">Salient</a>
-      <a href="https://github.com/Omonire/fscss-spotlight">Spotlight</a>
-      <a href="https://github.com/Omonire/fscss-showcase">Showcase</a>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 FSCSS Showcase. Built strictly with FSCSS. Free for the community.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Omonire/fscss-salient">Salient</a>
+        <a href="https://github.com/Omonire/fscss-spotlight">Spotlight</a>
+        <a href="https://github.com/Omonire/fscss-showcase">Showcase</a>
+      </div>
     </div>
   </footer>
 
   <script>
     var popup = document.getElementById("fscssPopup");
-    document.getElementById("closePopup").onclick = function () { popup.className = "popup hidden"; };
+    document.getElementById("closePopup").onclick = function () { popup.classList.add("hidden"); };
 
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -140,22 +185,6 @@
       document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
     } else {
       document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
-    }
-
-    if (!reduce) {
-      document.querySelectorAll("[data-tilt]").forEach(function (el) {
-        el.addEventListener("pointermove", function (e) {
-          var r = el.getBoundingClientRect();
-          var x = (e.clientX - r.left) / r.width - 0.5;
-          var y = (e.clientY - r.top) / r.height - 0.5;
-          el.style.setProperty("--rx", (-y * 10).toFixed(2) + "deg");
-          el.style.setProperty("--ry", (x * 12).toFixed(2) + "deg");
-        });
-        el.addEventListener("pointerleave", function () {
-          el.style.removeProperty("--rx");
-          el.style.removeProperty("--ry");
-        });
-      });
     }
   </script>
 </body>
