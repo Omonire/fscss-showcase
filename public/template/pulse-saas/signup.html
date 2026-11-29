@@ -1,0 +1,73 @@
+<!-- Engineered by Omonire (github.com/omonire) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account - Pulse</title>
+  <meta name="description" content="Create your free Pulse task board account.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-head">
+        <span class="logo">P</span>
+        <h1>Create your account</h1>
+        <p>Free forever. No credit card required.</p>
+      </div>
+
+      <form id="signupForm" class="form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="Ada Lovelace" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input class="input" id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 6 characters" minlength="6" required>
+        </div>
+        <button class="btn primary block" type="submit">Create free account</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="auth-alt">Already have an account? <a href="login.html">Sign in</a></p>
+      <p class="demo-note">This is a free demo product. Any valid details work and you will land on your dashboard immediately.</p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    var form = document.getElementById("signupForm");
+    var status = document.getElementById("status");
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      status.className = "status";
+      status.textContent = "Creating your account...";
+
+      try {
+        var json = await pulseApi("/api/auth/signup", {
+          name: form.name.value,
+          email: form.email.value,
+          password: form.password.value
+        });
+
+        pulseSetSession({ token: json.token, user: json.user });
+        status.className = "status ok";
+        status.textContent = json.message + " Opening your board...";
+        window.location.assign(json.redirect);
+      } catch (err) {
+        status.className = "status err";
+        status.textContent = err.message;
+      }
+    });
+  </script>
+</body>
+</html>

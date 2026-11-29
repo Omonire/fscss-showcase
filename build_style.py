@@ -14,6 +14,7 @@ pairs = [
     (PUBLIC / "template" / "ecommerce-landing-page" / "src" / "style.fscss", PUBLIC / "template" / "ecommerce-landing-page" / "style.css"),
     (PUBLIC / "template" / "school-landing-page" / "src" / "style.fscss", PUBLIC / "template" / "school-landing-page" / "style.css"),
     (PUBLIC / "template" / "google-signin" / "src" / "style.fscss", PUBLIC / "template" / "google-signin" / "style.css"),
+    (PUBLIC / "template" / "pulse-saas" / "src" / "style.fscss", PUBLIC / "template" / "pulse-saas" / "style.css"),
 ]
 
 new_templates = [

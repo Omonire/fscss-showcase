@@ -3,6 +3,7 @@
 
 const express = require("express");
 const path = require("path");
+const crypto = require("crypto");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -54,6 +55,83 @@ app.post("/api/auth/google", function (req, res) {
 app.post("/api/order", function (req, res) {
   var item = String(req.body.item || "item").trim();
   ok(res, { message: "Demo order placed for " + item + "." });
+});
+
+// ---------------------------------------------------------------------------
+// Pulse demo SaaS auth
+// A small, self-contained demo: credentials are validated, a short-lived demo
+// token is issued, and the client is redirected to the dashboard. Nothing is
+// persisted on the server, so this is safe to run as a public showcase.
+// ---------------------------------------------------------------------------
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function readEmail(value) {
+  return String(value || "").trim().toLowerCase();
+}
+
+function displayName(email, name) {
+  var clean = String(name || "").trim();
+  if (clean) return clean;
+  return email.split("@")[0].replace(/[._-]+/g, " ");
+}
+
+function issueSession(email, name) {
+  return {
+    token: crypto.randomBytes(24).toString("hex"),
+    user: { email: email, name: name },
+    redirect: "/template/pulse-saas/dashboard.html"
+  };
+}
+
+// Sign in. Returns 200 on success so the UI can move straight to the dashboard.
+app.post("/api/auth/login", function (req, res) {
+  var email = readEmail(req.body.email);
+  var password = String(req.body.password || "");
+
+  if (!EMAIL_RE.test(email)) {
+    return res.status(400).json({ ok: false, message: "Enter a valid email address." });
+  }
+  if (password.length < 6) {
+    return res.status(400).json({ ok: false, message: "Password must be at least 6 characters." });
+  }
+
+  var session = issueSession(email, displayName(email));
+  return ok(res, {
+    message: "Welcome back, " + session.user.name + ".",
+    token: session.token,
+    user: session.user,
+    redirect: session.redirect
+  });
+});
+
+// Create a free account. Demo only: any valid details are accepted.
+app.post("/api/auth/signup", function (req, res) {
+  var email = readEmail(req.body.email);
+  var password = String(req.body.password || "");
+  var name = String(req.body.name || "").trim();
+
+  if (!name) {
+    return res.status(400).json({ ok: false, message: "Please enter your name." });
+  }
+  if (!EMAIL_RE.test(email)) {
+    return res.status(400).json({ ok: false, message: "Enter a valid email address." });
+  }
+  if (password.length < 6) {
+    return res.status(400).json({ ok: false, message: "Password must be at least 6 characters." });
+  }
+
+  var session = issueSession(email, displayName(email, name));
+  return ok(res, {
+    message: "Account created. Welcome, " + session.user.name + ".",
+    token: session.token,
+    user: session.user,
+    redirect: session.redirect
+  });
+});
+
+// Sign out. The client clears its local session; this endpoint keeps parity.
+app.post("/api/auth/logout", function (req, res) {
+  ok(res, { message: "Signed out." });
 });
 
 // Full template listing page.

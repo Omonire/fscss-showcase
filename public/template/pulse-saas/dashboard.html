@@ -1,0 +1,224 @@
+<!-- Engineered by Omonire (github.com/omonire) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Pulse</title>
+  <meta name="description" content="Your free Pulse task board.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <a class="side-brand" href="index.html"><span class="logo">P</span>Pulse</a>
+      <nav class="side-nav" aria-label="Board filters">
+        <button class="side-link active" type="button" data-filter="all">All tasks</button>
+        <button class="side-link" type="button" data-filter="open">Open</button>
+        <button class="side-link" type="button" data-filter="done">Completed</button>
+      </nav>
+      <div class="side-user">
+        <div class="who">
+          <span class="avatar" id="avatar">?</span>
+          <div class="who-meta"><strong id="userName">Signed in</strong><span id="userEmail"></span></div>
+        </div>
+        <button class="btn danger sm" id="logout" type="button">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>My board</h1>
+          <p>Everything you need to keep moving.</p>
+        </div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-card"><p class="stat-label">Total tasks</p><p class="stat-value" id="statTotal">0</p></div>
+        <div class="stat-card"><p class="stat-label">Open</p><p class="stat-value" id="statOpen">0</p></div>
+        <div class="stat-card"><p class="stat-label">Completed</p><p class="stat-value ok" id="statDone">0</p></div>
+      </div>
+
+      <section class="panel">
+        <form class="task-form" id="taskForm">
+          <label class="field" style="margin:0;">
+            <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">New task</span>
+            <input class="input" id="taskInput" name="title" type="text" placeholder="What needs to be done?" maxlength="120" autocomplete="off" required>
+          </label>
+          <button class="btn primary" type="submit">Add task</button>
+        </form>
+
+        <div class="filters">
+          <button class="chip active" type="button" data-filter="all">All</button>
+          <button class="chip" type="button" data-filter="open">Open</button>
+          <button class="chip" type="button" data-filter="done">Done</button>
+        </div>
+
+        <div class="task-list" id="taskList" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      var session = pulseGetSession();
+
+      // Guard the dashboard: signed-out visitors go back to the login page.
+      if (!session || !session.user || !session.user.email) {
+        window.location.replace("login.html");
+        return;
+      }
+
+      var email = session.user.email;
+      var tasks = pulseSeedTasks(email);
+      var filter = "all";
+
+      var list = document.getElementById("taskList");
+      var form = document.getElementById("taskForm");
+      var input = document.getElementById("taskInput");
+
+      document.getElementById("userName").textContent = session.user.name;
+      document.getElementById("userEmail").textContent = email;
+      document.getElementById("avatar").textContent = pulseInitials(session.user.name);
+
+      function persist() {
+        pulseSaveTasks(email, tasks);
+      }
+
+      function visibleTasks() {
+        if (filter === "open") return tasks.filter(function (t) { return !t.done; });
+        if (filter === "done") return tasks.filter(function (t) { return t.done; });
+        return tasks;
+      }
+
+      function updateStats() {
+        var done = tasks.filter(function (t) { return t.done; }).length;
+        document.getElementById("statTotal").textContent = tasks.length;
+        document.getElementById("statOpen").textContent = tasks.length - done;
+        document.getElementById("statDone").textContent = done;
+      }
+
+      function taskRow(task) {
+        var row = document.createElement("div");
+        row.className = "task" + (task.done ? " done" : "");
+        row.dataset.id = task.id;
+
+        var check = document.createElement("button");
+        check.type = "button";
+        check.className = "task-check";
+        check.setAttribute("aria-checked", task.done ? "true" : "false");
+        check.setAttribute("aria-label", task.done ? "Mark as open" : "Mark as done");
+        check.dataset.action = "toggle";
+        check.innerHTML = task.done ? "<span>✓</span>" : "";
+
+        var body = document.createElement("div");
+        body.className = "task-body";
+
+        var title = document.createElement("div");
+        title.className = "task-title";
+        title.textContent = task.title;
+
+        var meta = document.createElement("div");
+        meta.className = "task-meta";
+        meta.textContent = task.done ? "Completed" : "Open";
+
+        body.appendChild(title);
+        body.appendChild(meta);
+
+        var del = document.createElement("button");
+        del.type = "button";
+        del.className = "task-del";
+        del.dataset.action = "delete";
+        del.setAttribute("aria-label", "Delete task");
+        del.textContent = "✕";
+
+        row.appendChild(check);
+        row.appendChild(body);
+        row.appendChild(del);
+        return row;
+      }
+
+      function render() {
+        list.textContent = "";
+        var items = visibleTasks();
+
+        if (!items.length) {
+          var empty = document.createElement("div");
+          empty.className = "empty";
+          empty.textContent = filter === "done"
+            ? "No completed tasks yet. Finish one to see it here."
+            : "Nothing here yet. Add your first task above.";
+          list.appendChild(empty);
+        } else {
+          items.forEach(function (task) { list.appendChild(taskRow(task)); });
+        }
+
+        updateStats();
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var title = input.value.trim();
+        if (!title) return;
+
+        tasks.unshift({
+          id: "t" + Date.now().toString(36),
+          title: title,
+          done: false,
+          createdAt: Date.now()
+        });
+
+        input.value = "";
+        persist();
+        render();
+        input.focus();
+      });
+
+      // Event delegation keeps the list fast as it grows.
+      list.addEventListener("click", function (event) {
+        var button = event.target.closest("button[data-action]");
+        if (!button) return;
+
+        var row = button.closest(".task");
+        var id = row && row.dataset.id;
+        var task = tasks.find(function (t) { return t.id === id; });
+        if (!task) return;
+
+        if (button.dataset.action === "toggle") {
+          task.done = !task.done;
+        } else if (button.dataset.action === "delete") {
+          tasks = tasks.filter(function (t) { return t.id !== id; });
+        }
+
+        persist();
+        render();
+      });
+
+      function setFilter(next) {
+        filter = next;
+        document.querySelectorAll("[data-filter]").forEach(function (el) {
+          el.classList.toggle("active", el.dataset.filter === next);
+        });
+        render();
+      }
+
+      document.querySelectorAll("[data-filter]").forEach(function (el) {
+        el.addEventListener("click", function () { setFilter(el.dataset.filter); });
+      });
+
+      document.getElementById("logout").addEventListener("click", function () {
+        pulseClearSession();
+        pulseApi("/api/auth/logout", {}).catch(function () {});
+        window.location.replace("login.html");
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
