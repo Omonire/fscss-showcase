@@ -73,6 +73,8 @@ img { max-width: 100%; display: block; }
 .btn-ghost:hover { background: var(--bg-soft); color: var(--ink); }
 .btn-outline { background: #fff; color: var(--ink); border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
 .btn-outline:hover { border-color: #c3ccdb; }
+.btn-icon { padding: 0; width: 40px; height: 40px; }
+.btn-icon svg { width: 18px; height: 18px; }
 
 /* ---------- Header ---------- */
 .site-header {
