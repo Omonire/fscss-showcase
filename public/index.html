@@ -252,5 +252,128 @@
       document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
     }
   </script>
+
+  <script type="module">
+    (async function () {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      var heroSelectors = [".hero .kicker", ".hero-title", ".hero-lead", ".hero-actions", ".trust", ".source-card"];
+      function resetHero() {
+        heroSelectors.forEach(function (s) {
+          var el = document.querySelector(s);
+          if (el) el.style.opacity = "";
+        });
+      }
+
+      try {
+        var motion = await import("https://cdn.jsdelivr.net/npm/motion@12/+esm");
+        var animate = motion.animate;
+        var scroll = motion.scroll;
+        var inView = motion.inView;
+        var ease = [0.16, 1, 0.3, 1];
+        var fine = window.matchMedia("(pointer: fine)").matches;
+
+        var bar = document.createElement("div");
+        bar.className = "scroll-progress";
+        bar.setAttribute("aria-hidden", "true");
+        document.body.appendChild(bar);
+        function paintProgress() {
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          var p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+          bar.style.transform = "scaleX(" + p + ")";
+        }
+        window.addEventListener("scroll", paintProgress, { passive: true });
+        paintProgress();
+
+        var heroEls = [".hero .kicker", ".hero-title", ".hero-lead", ".hero-actions", ".trust"]
+          .map(function (s) { return document.querySelector(s); }).filter(Boolean);
+        heroEls.forEach(function (el, i) {
+          animate(el, { y: [18, 0] }, { duration: 0.9, delay: i * 0.07, ease: ease });
+        });
+
+        if (fine) {
+          var spot = document.createElement("div");
+          spot.className = "spotlight";
+          spot.setAttribute("aria-hidden", "true");
+          document.body.appendChild(spot);
+          var tx = window.innerWidth / 2;
+          var ty = window.innerHeight * 0.3;
+          var sx = tx;
+          var sy = ty;
+          window.addEventListener("pointermove", function (e) { tx = e.clientX; ty = e.clientY; }, { passive: true });
+          (function loop() {
+            sx += (tx - sx) * 0.14;
+            sy += (ty - sy) * 0.14;
+            spot.style.transform = "translate3d(" + sx + "px," + sy + "px,0)";
+            requestAnimationFrame(loop);
+          })();
+        }
+
+        document.querySelectorAll(".stat b").forEach(function (el) {
+          var raw = el.textContent.trim();
+          var target = parseInt(raw.replace(/[^\d]/g, ""), 10);
+          if (isNaN(target)) return;
+          var suffix = raw.indexOf("%") > -1 ? "%" : "";
+          var played = false;
+          inView(el, function () {
+            if (played) return;
+            played = true;
+            var start = null;
+            var dur = 1300;
+            function tick(now) {
+              if (start === null) start = now;
+              var t = Math.max(0, Math.min(1, (now - start) / dur));
+              var e = 1 - Math.pow(1 - t, 3);
+              el.textContent = Math.round(target * e) + suffix;
+              if (t < 1) requestAnimationFrame(tick);
+              else el.textContent = target + suffix;
+            }
+            requestAnimationFrame(tick);
+          }, { amount: 0.6 });
+        });
+
+        var sourceCard = document.querySelector(".source-card");
+        var hero = document.querySelector(".hero");
+        if (sourceCard && hero) {
+          scroll(animate(sourceCard, { y: [0, -48] }, { ease: "linear" }), {
+            target: hero,
+            offset: ["start start", "end start"]
+          });
+        }
+
+        if (fine) {
+          document.querySelectorAll(".case, .why").forEach(function (el) {
+            el.addEventListener("pointermove", function (e) {
+              var r = el.getBoundingClientRect();
+              var px = (e.clientX - r.left) / r.width - 0.5;
+              var py = (e.clientY - r.top) / r.height - 0.5;
+              animate(el, { rotateX: -py * 4, rotateY: px * 4, transformPerspective: 900 }, { duration: 0.4, ease: "ease-out" });
+            });
+            el.addEventListener("pointerleave", function () {
+              animate(el, { rotateX: 0, rotateY: 0 }, { duration: 0.6, ease: ease });
+            });
+          });
+
+          document.querySelectorAll(".btn-gold, .btn-ghost").forEach(function (btn) {
+            btn.addEventListener("pointermove", function (e) {
+              var r = btn.getBoundingClientRect();
+              animate(btn, {
+                x: (e.clientX - r.left - r.width / 2) * 0.18,
+                y: (e.clientY - r.top - r.height / 2) * 0.18
+              }, { duration: 0.3, ease: "ease-out" });
+            });
+            btn.addEventListener("pointerleave", function () {
+              animate(btn, { x: 0, y: 0 }, { duration: 0.5, ease: ease });
+            });
+          });
+        }
+
+        document.documentElement.dataset.motion = "on";
+      } catch (err) {
+        resetHero();
+        console.warn("Motion layer unavailable:", err);
+      }
+    })();
+  </script>
 </body>
 </html>
