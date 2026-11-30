@@ -4,160 +4,216 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0b">
   <title>FSCSS Showcase - Free Community Templates Built with FSCSS</title>
   <meta name="description" content="Explore free FSCSS templates: SaaS, personal, ecommerce, school, and sign-in demos. Built strictly with FSCSS for the community.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <meta property="og:title" content="FSCSS Showcase - Free Community Templates Built with FSCSS">
   <meta property="og:description" content="Explore free FSCSS templates: SaaS, personal, ecommerce, school, and sign-in demos. Built strictly with FSCSS for the community.">
   <meta property="og:image" content="/og/home.png">
-  <meta property="og:url" content="https://fscss-cases.vercel.app/">
+  <meta property="og:url" content="https://fscss-showcase.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FSCSS Showcase - Free Community Templates Built with FSCSS">
   <meta name="twitter:description" content="Explore free FSCSS templates: SaaS, personal, ecommerce, school, and sign-in demos. Built strictly with FSCSS for the community.">
   <meta name="twitter:image" content="/og/home.png">
 </head>
 <body>
-  <div class="popup" id="fscssPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
-    <div class="popup-card">
-      <p class="eyebrow">FSCSS Community Notice</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="notice" id="fscssPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <div class="notice-card">
+      <p class="kicker">FSCSS Community Notice</p>
       <h2 id="popupTitle">Strictly built with FSCSS</h2>
       <p>This showcase was made with <strong>FSCSS only</strong>. No Tailwind, no Bootstrap, no other styling framework. Any promotion in place of FSCSS in this showcase is assumed illegal. It is free for the community to use.</p>
-      <button class="btn btn-primary" id="closePopup" type="button">Enter showcase</button>
+      <button class="btn btn-gold" id="closePopup" type="button">Enter showcase</button>
     </div>
   </div>
 
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="/"><span class="brand-mark">F</span>FSCSS Showcase</a>
-      <nav class="nav-links">
-        <a href="#templates">Templates</a>
-        <a href="#features">Features</a>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="/"><span class="brand-mark">F</span><span class="brand-txt">FSCSS <em>Showcase</em></span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#cases">Cases</a>
+        <a href="#why">Why FSCSS</a>
         <a href="https://github.com/Omonire/fscss-showcase">GitHub</a>
       </nav>
-      <div class="nav-cta">
-        <a class="btn btn-ghost" href="https://github.com/Omonire/fscss-showcase">Star on GitHub</a>
-        <a class="btn btn-primary" href="#templates">Browse templates</a>
+      <div class="topbar-cta">
+        <a class="btn btn-quiet" href="https://github.com/Omonire/fscss-showcase">Star on GitHub</a>
+        <a class="btn btn-gold" href="#cases">Browse templates</a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <span class="pill"><span class="dot"></span><b>35 free templates</b> · Strictly FSCSS</span>
-        <h1 class="hero-title">Ship beautiful interfaces<br><span class="grad">without the framework noise.</span></h1>
-        <p class="hero-lead">A free, community-built showcase of real templates made <strong>strictly with FSCSS</strong>. Browse, copy the source, and ship — no Tailwind, no Bootstrap.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="#templates">Browse templates</a>
-          <a class="btn btn-outline btn-lg" href="https://github.com/Omonire/fscss-showcase">View the repo</a>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <span class="kicker"><span class="live" aria-hidden="true"></span>35 free templates / strictly FSCSS</span>
+          <h1 class="hero-title">Ship the source,<br><span class="line-2">not the stack.</span></h1>
+          <p class="hero-lead">A free, community-built collection of real templates authored <strong>strictly in FSCSS</strong>. Copy the source, cut the dependencies, and ship something that is yours.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold btn-lg" href="#cases">Browse templates</a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/Omonire/fscss-showcase">View the repo</a>
+          </div>
+          <ul class="trust">
+            <li><i aria-hidden="true">✓</i> 100% FSCSS</li>
+            <li><i aria-hidden="true">✓</i> Free for the community</li>
+            <li><i aria-hidden="true">✓</i> Copy, remix, ship</li>
+          </ul>
         </div>
-        <div class="trust">
-          <span><i>✓</i> 100% FSCSS</span>
-          <span><i>✓</i> Free for the community</span>
-          <span><i>✓</i> Copy, remix, ship</span>
-        </div>
+
+        <aside class="source-card" aria-label="Example FSCSS source">
+          <div class="source-bar">
+            <span class="source-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="source-file">case.fscss</span>
+            <span class="source-badge">live</span>
+          </div>
+          <pre class="code"><code><span class="c">/* case.fscss */</span>
+<span class="p">.card</span> {
+  <span class="k">stack</span>: <span class="v">12px</span>;
+  <span class="k">px</span>: <span class="v">16px</span>;
+  <span class="k">py</span>: <span class="v">14px</span>;
+  <span class="k">rounded</span>: <span class="v">12px</span>;
+  <span class="k">bg</span>: <span class="v">#17171a</span>;
+  <span class="k">border</span>: <span class="v">1px solid #2a2a2e</span>;
+}</code></pre>
+          <div class="source-foot">
+            <span>compiles to plain CSS</span>
+            <span>0 dependencies</span>
+          </div>
+        </aside>
       </div>
 
-      <div class="container">
-        <div class="browser" aria-hidden="true">
-          <div class="browser-bar"><span></span><span></span><span></span><p>fscss-cases.vercel.app</p></div>
-          <div class="browser-body">
-            <div class="mini-grid">
-              <div class="mini m1"><span>SaaS</span><strong>Salient</strong></div>
-              <div class="mini m2"><span>Portfolio</span><strong>Spotlight</strong></div>
-              <div class="mini m3"><span>Store</span><strong>Ecommerce</strong></div>
-              <div class="mini m4"><span>Education</span><strong>School</strong></div>
-              <div class="mini m5"><span>Auth</span><strong>Google Sign-In</strong></div>
-              <div class="mini m6"><span>Startup</span><strong>Launch</strong></div>
-            </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-set">
+            <span>Salient</span><span>Spotlight</span><span>Ecommerce</span><span>School</span><span>Google Sign-In</span><span>Startup</span><span>Agency</span><span>Portfolio</span><span>Restaurant</span><span>Fitness</span><span>Podcast</span><span>Analytics</span>
+          </div>
+          <div class="marquee-set">
+            <span>Salient</span><span>Spotlight</span><span>Ecommerce</span><span>School</span><span>Google Sign-In</span><span>Startup</span><span>Agency</span><span>Portfolio</span><span>Restaurant</span><span>Fitness</span><span>Podcast</span><span>Analytics</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="stats">
-      <div class="container stats-grid">
-        <div class="stat"><p class="num">35</p><p>Live demos</p></div>
-        <div class="stat"><p class="num">100%</p><p>FSCSS only</p></div>
-        <div class="stat"><p class="num">0</p><p>Other frameworks</p></div>
-        <div class="stat"><p class="num">Free</p><p>For the community</p></div>
+    <section class="stats" aria-label="Showcase statistics">
+      <div class="wrap stats-in">
+        <div class="stat"><b>35</b><span>Live demos</span></div>
+        <div class="stat"><b>100%</b><span>FSCSS only</span></div>
+        <div class="stat"><b>0</b><span>Other frameworks</span></div>
+        <div class="stat"><b>Free</b><span>For the community</span></div>
       </div>
     </section>
 
-    <section id="templates" class="section">
-      <div class="container">
-        <div class="section-head reveal">
+    <section id="cases" class="section">
+      <div class="wrap">
+        <div class="sec-head reveal">
           <div>
-            <p class="eyebrow">Templates</p>
-            <h2>Pick a demo. Open the code. Build yours.</h2>
-            <p>Real pages with real layouts — every one authored in FSCSS.</p>
+            <p class="kicker">The index</p>
+            <h2>Real pages. Real layouts. Real source.</h2>
+            <p>Six featured cases from the collection, every one authored in FSCSS.</p>
           </div>
-          <a class="link-arrow" href="/templates">View all templates →</a>
+          <a class="sec-link" href="/templates">View all 35 <span aria-hidden="true">→</span></a>
         </div>
 
-        <div class="tpl-grid">
-          <a class="tpl reveal" href="/template/salient"><div class="tpl-thumb t1"><span class="tpl-badge">SaaS</span></div><div class="tpl-body"><h3>Salient</h3><p>Clean SaaS landing page with pricing and CTA.</p><span class="tpl-open">Open template →</span></div></a>
-          <a class="tpl reveal" href="/template/spotlight"><div class="tpl-thumb t2"><span class="tpl-badge">Portfolio</span></div><div class="tpl-body"><h3>Spotlight</h3><p>Personal website with articles and work timeline.</p><span class="tpl-open">Open template →</span></div></a>
-          <a class="tpl reveal" href="/template/ecommerce-landing-page"><div class="tpl-thumb t3"><span class="tpl-badge">Store</span></div><div class="tpl-body"><h3>Ecommerce</h3><p>Modern product landing page for online shops.</p><span class="tpl-open">Open template →</span></div></a>
-          <a class="tpl reveal" href="/template/school-landing-page"><div class="tpl-thumb t4"><span class="tpl-badge">Education</span></div><div class="tpl-body"><h3>School</h3><p>Friendly school landing page with programs.</p><span class="tpl-open">Open template →</span></div></a>
-          <a class="tpl reveal" href="/template/google-signin"><div class="tpl-thumb t5"><span class="tpl-badge">Auth</span></div><div class="tpl-body"><h3>Google Sign-In</h3><p>Clean sign-in redesign concept demo.</p><span class="tpl-open">Open template →</span></div></a>
-          <a class="tpl reveal" href="/template/startup-landing"><div class="tpl-thumb t6"><span class="tpl-badge">Startup</span></div><div class="tpl-body"><h3>Startup</h3><p>Bold startup landing page for a new launch.</p><span class="tpl-open">Open template →</span></div></a>
+        <div class="cases">
+          <a class="case reveal" href="/template/salient">
+            <span class="case-no">01</span>
+            <span class="case-main"><span class="case-name">Salient</span><span class="case-desc">Clean SaaS landing with pricing and CTAs.</span></span>
+            <span class="case-cat">SaaS</span>
+            <span class="case-swatch sw1" aria-hidden="true"></span>
+            <span class="case-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="case reveal" href="/template/spotlight">
+            <span class="case-no">02</span>
+            <span class="case-main"><span class="case-name">Spotlight</span><span class="case-desc">Personal site with articles and a work timeline.</span></span>
+            <span class="case-cat">Portfolio</span>
+            <span class="case-swatch sw2" aria-hidden="true"></span>
+            <span class="case-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="case reveal" href="/template/ecommerce-landing-page">
+            <span class="case-no">03</span>
+            <span class="case-main"><span class="case-name">Ecommerce</span><span class="case-desc">Modern product landing for online shops.</span></span>
+            <span class="case-cat">Store</span>
+            <span class="case-swatch sw3" aria-hidden="true"></span>
+            <span class="case-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="case reveal" href="/template/school-landing-page">
+            <span class="case-no">04</span>
+            <span class="case-main"><span class="case-name">School</span><span class="case-desc">Friendly school page with programs and admissions.</span></span>
+            <span class="case-cat">Education</span>
+            <span class="case-swatch sw4" aria-hidden="true"></span>
+            <span class="case-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="case reveal" href="/template/google-signin">
+            <span class="case-no">05</span>
+            <span class="case-main"><span class="case-name">Google Sign-In</span><span class="case-desc">A clean sign-in redesign concept.</span></span>
+            <span class="case-cat">Auth</span>
+            <span class="case-swatch sw5" aria-hidden="true"></span>
+            <span class="case-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="case reveal" href="/template/startup-landing">
+            <span class="case-no">06</span>
+            <span class="case-main"><span class="case-name">Startup</span><span class="case-desc">Bold launch page for a new product.</span></span>
+            <span class="case-cat">Launch</span>
+            <span class="case-swatch sw6" aria-hidden="true"></span>
+            <span class="case-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section" style="padding-top:0;">
-      <div class="container">
-        <div class="section-head reveal">
+    <section id="why" class="section section-tight">
+      <div class="wrap">
+        <div class="sec-head reveal">
           <div>
-            <p class="eyebrow">Why FSCSS</p>
+            <p class="kicker">Why FSCSS</p>
             <h2>Everything you need. Nothing you don't.</h2>
           </div>
         </div>
-        <div class="features">
-          <div class="feature wide reveal">
-            <div class="feature-ico">F</div>
+        <div class="why-grid">
+          <article class="why why-accent reveal">
+            <div class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/></svg></div>
             <h3>Strictly FSCSS</h3>
-            <p>Every template here is styled with FSCSS — utility-style shorthands, variables, loops, and reusable blocks. No other styling framework is promoted or required.</p>
-          </div>
-          <div class="feature reveal">
-            <div class="feature-ico">∞</div>
+            <p>Every template is styled with FSCSS — utility shorthands, variables, loops, and reusable blocks. No other styling framework is promoted or required.</p>
+          </article>
+          <article class="why reveal">
+            <div class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
             <h3>Free for community</h3>
             <p>Use, learn, remix, and share. Built to help FSCSS grow.</p>
-          </div>
-          <div class="feature reveal">
-            <div class="feature-ico">↑</div>
+          </article>
+          <article class="why reveal">
+            <div class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="m5 10 7-7 7 7"/></svg></div>
             <h3>Deploy anywhere</h3>
-            <p>Simple static/template setup for Vercel or Render.</p>
-          </div>
-          <div class="feature reveal">
-            <div class="feature-ico">✦</div>
+            <p>A simple static and template setup for Vercel or Render.</p>
+          </article>
+          <article class="why reveal">
+            <div class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.2 5.6L20 10l-5.8 1.4L12 17l-2.2-5.6L4 10l5.8-1.4z"/></svg></div>
             <h3>Readable source</h3>
-            <p>Open the code, see the FSCSS, copy what you need.</p>
-          </div>
+            <p>Open the code, see the FSCSS, copy exactly what you need.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section" style="padding-top:0;">
-      <div class="container">
+    <section class="section section-tight">
+      <div class="wrap">
         <div class="cta reveal">
-          <div class="cta-inner">
-            <h2>Thirty-five cases. One language. Zero frameworks.</h2>
-            <p>Every demo is hand-built with FSCSS. Grab the source, remix it, ship it.</p>
-            <a class="btn btn-primary btn-lg" href="/templates">See all cases</a>
-          </div>
+          <p class="kicker">The full collection</p>
+          <h2>Thirty-five cases. One language. Zero frameworks.</h2>
+          <p>Every demo is hand-built with FSCSS. Grab the source, remix it, ship it.</p>
+          <a class="btn btn-gold btn-lg" href="/templates">See all cases</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="wrap footer-in">
       <p>© 2026 FSCSS Showcase. Built strictly with FSCSS. Free for the community.</p>
       <div class="footer-links">
         <a href="https://github.com/Omonire/fscss-salient">Salient</a>
@@ -169,7 +225,16 @@
 
   <script>
     var popup = document.getElementById("fscssPopup");
-    document.getElementById("closePopup").onclick = function () { popup.classList.add("hidden"); };
+    var closePopup = document.getElementById("closePopup");
+    if (popup && closePopup) {
+      closePopup.onclick = function () { popup.classList.add("hidden"); };
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !popup.classList.contains("hidden")) {
+          popup.classList.add("hidden");
+        }
+      });
+      closePopup.focus();
+    }
 
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

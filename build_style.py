@@ -9,6 +9,7 @@ PUBLIC = HERE / "public"
 
 pairs = [
     (PUBLIC / "src" / "home.fscss", PUBLIC / "style.css"),
+    (PUBLIC / "src" / "templates.fscss", PUBLIC / "templates.css"),
     (PUBLIC / "template" / "salient" / "src" / "style.fscss", PUBLIC / "template" / "salient" / "style.css"),
     (PUBLIC / "template" / "spotlight" / "src" / "style.fscss", PUBLIC / "template" / "spotlight" / "style.css"),
     (PUBLIC / "template" / "ecommerce-landing-page" / "src" / "style.fscss", PUBLIC / "template" / "ecommerce-landing-page" / "style.css"),
